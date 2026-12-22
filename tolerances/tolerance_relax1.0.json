@@ -1,0 +1,37 @@
+{
+ "note": "Tolerances (% of head size) from the 3-hour run's evaluate.py output (results.md), rounded to 0.1. Running evaluate.py regenerates exact values.",
+ "bands": [
+  0,
+  30,
+  60,
+  90.01
+ ],
+ "relax": 1.0,
+ "tol": {
+  "left_eye": [
+   7.8,
+   5.2,
+   5.2
+  ],
+  "right_eye": [
+   7.6,
+   4.9,
+   6.3
+  ],
+  "nose": [
+   10.2,
+   8.0,
+   9.9
+  ],
+  "mouth": [
+   8.2,
+   6.0,
+   4.5
+  ],
+  "chin": [
+   9.2,
+   5.7,
+   3.2
+  ]
+ }
+}

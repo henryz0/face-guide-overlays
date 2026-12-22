@@ -1,0 +1,12 @@
+torch
+torchvision
+opencv-python
+numpy
+scipy
+matplotlib
+pandas
+mediapipe
+dlib-bin
+gdown
+nbformat
+jupyter
