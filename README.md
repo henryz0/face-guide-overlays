@@ -15,7 +15,7 @@ Training takes 3 hours. The trained models are already included (`models/guide.p
 1. Create a new Kaggle notebook, upload `notebooks/02_eval_tolerance.ipynb` (File > Import notebook).
 2. Right side > Settings: turn **Internet ON** (needed once for pip, MediaPipe and dlib model files). GPU is optional (T4 is faster).
 3. Right side > Add input:
-   - **required:** the AFLW2000-3D data: search Kaggle datasets for `kameo4189/aflw2000-300wlp`;
+   - **required:** the dataset **AFLW2000_300W-LP** by kameo4189. Open https://www.kaggle.com/datasets/kameo4189/aflw2000-300wlp and use "New Notebook" from that page, or paste that URL into the Add Input search box (do not search by name: other items such as notebooks can show up first). Check the file panel: it must show the folders `AFLW2000-3D` and `300W-LP`;
    - **required:** this code, as a dataset (upload the repo folder, with `models/guide.pt` and `models/detector.pt`) or let the first cell `git clone` it;
    - optional: FS2K (sketch benchmark) for the real-sketch results; your own sketches folder for the demo.
 4. Run all cells. Takes about 10 min without FS2K, about 25 min with it.
@@ -60,7 +60,7 @@ Outputs use the shipped tolerance file `tolerances/tolerance_relax1.0.json` unle
 | `models/` | `guide.pt`, `detector.pt` |
 
 ## Data
-- **AFLW2000-3D** (evaluation, never trained on): Kaggle `kameo4189/aflw2000-300wlp`.
+- **AFLW2000-3D** (evaluation, never trained on): Kaggle `https://www.kaggle.com/datasets/kameo4189/aflw2000-300wlp`.
 - **300W-LP** (training only, same Kaggle dataset). Not needed for evaluation.
 - **FS2K** (real traced sketches, optional): https://github.com/DengPingFan/FS2K. Needs `anno_train.json`, `anno_test.json` and the images; run `python prepare_fs2k.py --root <FS2K folder>` (the notebook does this).
 - Your own sketches: any folder of .png/.jpg.
