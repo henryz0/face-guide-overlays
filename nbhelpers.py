@@ -21,8 +21,11 @@ def find_repo(repo_url="https://github.com/USERNAME/face-guide-overlays", start=
 
 
 def setup_work(repo, work):
-    """Copy the code (and shipped tolerances) into a writable working folder."""
+    """Copy the code (and shipped tolerances) into a writable working folder.
+    Safe to run twice: if `repo` already is the working folder, nothing is copied."""
     os.makedirs(work, exist_ok=True)
+    if os.path.realpath(repo) == os.path.realpath(work):
+        return work
     for f in glob.glob(os.path.join(repo, "*.py")):
         shutil.copy(f, work)
     shutil.copytree(os.path.join(repo, "tolerances"), os.path.join(work, "tolerances"), dirs_exist_ok=True)
